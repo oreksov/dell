@@ -1,5 +1,5 @@
 # main.py
-print("Добро пожаловать в калькулятор!")
+print("Калькулятор версия 1.0")
 def add(a, b):
     return a + b
 if __name__ == "__main__":
